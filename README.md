@@ -1,10 +1,10 @@
-# An Integrated Framework for Intrusion Prevention, Detection, and Adaptive Response with a Laboratory Live-Traffic Demonstration
+# H-IPDRS: Hierarchical Intrusion Prevention, Detection, and Response System
 
-> **Paper:** Gole P., Shrivastava S., Singh K., Patel K., Bharti U. and Bajaj D. (2026). *An Integrated Framework for Intrusion Prevention, Detection, and Adaptive Response with a Laboratory Live-Traffic Demonstration.* Frontiers in Computer Science.  
+> **Authors:** Pushkar Gole, Shiksha Shrivastava, Kalash Singh, Kriti Patel, Urmil Bharti, and Deepali Bajaj  
 > **Affiliation:** Department of Computer Science, Shaheed Rajguru College of Applied Sciences for Women, University of Delhi, New Delhi, India  
 > **Correspondence:** Deepali Bajaj · deepali.bajaj@rajguru.du.ac.in
 
-Official code repository for **H-IPDRS** (*Hierarchical Intrusion Prevention, Detection, and Response System*), an explainable framework for multi-dataset learning and integrated prevention, detection, and response:
+Official code repository for **H-IPDRS** (*Hierarchical Intrusion Prevention, Detection, and Response System*), an integrated framework for multi-dataset learning, intrusion prevention, detection, and adaptive response:
 
 1. **Adaptive IPS** — Calibrated Random Forest classifier with an offline false-positive-rate-constrained threshold and SHapley Additive exPlanations (SHAP)-based risk explanation, achieving precision, recall, and FPR of **99.59%, 99.09%, and 0.93%** respectively.
 2. **Hierarchical IDS** — Three-level classification architecture trained on balanced data fused from NSL-KDD, UNSW-NB15, and CICIDS2017, with optimised feature engineering:
@@ -18,9 +18,9 @@ Official code repository for **H-IPDRS** (*Hierarchical Intrusion Prevention, De
 
 ---
 
-## Abstract
+## Overview
 
-> With the increasing sophistication and diversity of cyber-attacks, defensive systems must provide robust detection, explainable prevention, and cost-aware response. However, many existing intrusion detection solutions rely on single-dataset evaluation, static blocking and mitigation strategies. In this paper, we propose the Hierarchical Intrusion Prevention, Detection, and Response System (H-IPDRS), an explainable framework for multi-dataset learning and integrated prevention, detection and response. The framework first incorporates an intrusion prevention system based on a calibrated Random Forest classifier with an offline false-positive-rate-constrained threshold and SHapley Additive exPlanations (SHAP)-based risk explanation, achieving a precision, recall, and false positive rate of 99.59%, 99.09%, and 0.93%, respectively. Subsequently, the intrusion detection component integrates balanced data fusion from NSL-KDD, UNSW-NB15, and CICIDS2017, followed by optimised feature engineering and a three-level classification architecture for benign vs attack classification, attack group identification, and fine-grained attack classification. An end-to-end accuracy of 97.63% is achieved with Top-3 hierarchical evaluation across 63 unified attack classes. Finally, H-IPDRS incorporates a response module formulated as a contextual bandit (discount factor 0), whose action values are learned by a Double Deep Q-Network with Prioritised Experience Replay, to select mitigation actions using a cost-aware multi-objective reward function, achieving an average reward of 4.240 across five seeds. In the full-pipeline evaluation, the system achieves a 99.57% detection rate and a 1.07% false positive rate while forwarding only 0.62% of evaluated flows to the intrusion detection stage. This is slightly worse than the standalone IDS (99.75% and 0.74%), so the pipeline is a workload-reduction strategy rather than an accuracy improvement. A laboratory demonstration using scripted live-attack traffic in an isolated network illustrates the end-to-end operation of H-IPDRS. This demonstrates feasibility rather than serving as a performance benchmark.
+With the increasing sophistication and diversity of cyber-attacks, defensive systems must provide robust detection, explainable prevention, and cost-aware response. However, many existing intrusion detection solutions rely on single-dataset evaluation, static blocking and mitigation strategies. H-IPDRS is an explainable framework for multi-dataset learning and integrated prevention, detection and response. The framework first incorporates an intrusion prevention system based on a calibrated Random Forest classifier with an offline false-positive-rate-constrained threshold and SHapley Additive exPlanations (SHAP)-based risk explanation, achieving a precision, recall, and false positive rate of 99.59%, 99.09%, and 0.93%, respectively. Subsequently, the intrusion detection component integrates balanced data fusion from NSL-KDD, UNSW-NB15, and CICIDS2017, followed by optimised feature engineering and a three-level classification architecture for benign vs attack classification, attack group identification, and fine-grained attack classification. An end-to-end accuracy of 97.63% is achieved with Top-3 hierarchical evaluation across 63 unified attack classes. Finally, H-IPDRS incorporates a response module formulated as a contextual bandit (discount factor 0), whose action values are learned by a Double Deep Q-Network with Prioritised Experience Replay, to select mitigation actions using a cost-aware multi-objective reward function, achieving an average reward of 4.240 across five seeds. In the full-pipeline evaluation, the system achieves a 99.57% detection rate and a 1.07% false positive rate while forwarding only 0.62% of evaluated flows to the intrusion detection stage. A laboratory demonstration using scripted live-attack traffic in an isolated network illustrates the end-to-end operation of H-IPDRS.
 
 ---
 
@@ -169,17 +169,15 @@ The Kali Linux traffic-generation / attack scripts used to stimulate the live la
 
 ## Citation & Licence
 
-If you use this code or the trained models in your research, please cite:
+If you find this work or code useful in your research, please cite:
 
 ```bibtex
 @article{gole2026hipdrs,
-  title   = {An Integrated Framework for Intrusion Prevention, Detection, and Adaptive Response
-             with a Laboratory Live-Traffic Demonstration},
-  author  = {Gole, Pushkar and Shrivastava, Shiksha and Singh, Kalash and Patel, Kriti
-             and Bharti, Urmil and Bajaj, Deepali},
-  journal = {Frontiers in Computer Science},
-  year    = {2026},
-  note    = {Shaheed Rajguru College of Applied Sciences for Women, University of Delhi}
+  title  = {An Integrated Framework for Intrusion Prevention, Detection, and Adaptive Response
+            with a Laboratory Live-Traffic Demonstration},
+  author = {Gole, Pushkar and Shrivastava, Shiksha and Singh, Kalash and Patel, Kriti
+            and Bharti, Urmil and Bajaj, Deepali},
+  year   = {2026}
 }
 ```
 
