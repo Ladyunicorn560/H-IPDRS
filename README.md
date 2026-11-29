@@ -167,18 +167,6 @@ The Kali Linux traffic-generation / attack scripts used to stimulate the live la
 
 ---
 
-## Citation & Licence
-
-If you find this work or code useful in your research, please cite:
-
-```bibtex
-@article{gole2026hipdrs,
-  title  = {An Integrated Framework for Intrusion Prevention, Detection, and Adaptive Response
-            with a Laboratory Live-Traffic Demonstration},
-  author = {Gole, Pushkar and Shrivastava, Shiksha and Singh, Kalash and Patel, Kriti
-            and Bharti, Urmil and Bajaj, Deepali},
-  year   = {2026}
-}
-```
+## Licence
 
 This repository is released under the [MIT License](LICENSE).
