@@ -1,0 +1,31 @@
+# Datasets (large raw files and generated fused/preprocessed CSVs)
+data/
+
+# Trained model artifacts (hosted via GitHub Releases)
+models/*.pkl
+models/*.pth
+*.pkl
+*.pth
+*.joblib
+
+# Runtime metrics, run logs, and dynamic test outputs
+*.log
+*.jsonl
+ips_blocked_ips.json
+ips_greyzone.csv
+ips_log.csv
+ips_log_v2.json
+ips_metrics.json
+ids_log.csv
+ids_log_v3.json
+ids_metrics.json
+irs_log.json
+irs_metrics.json
+capture_manifest.json
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
